@@ -1,7 +1,7 @@
 // AB-100 題庫（由 AB-100_questions.docx 解析；答案為社群共識，非官方）
 const AB100_DATA = {
  "title": "AB-100 模擬測驗題庫",
- "source": "ExamTopics 討論區整理（共 125 題）；答案依社群投票與討論摘要整理，非官方答案。",
+ "source": "ExamTopics 討論區整理（共 129 題）；答案依社群投票與討論摘要整理，非官方答案。",
  "domains": {
   "S": "規劃 AI 驅動的商業解決方案",
   "D": "設計 AI 驅動的商業解決方案",
@@ -699,6 +699,36 @@ const AB100_DATA = {
    "exp": "Grounding 結果不佳，先驗證並清理 Dataverse 資料品質。"
   },
   {
+   "id": "T1Q21",
+   "exam": "Topic 1 Q21",
+   "q": "A company plans to deploy a Microsoft Copilot Studio agent to enhance customer support.\nThe company stores customer data across ServiceNow, Microsoft Dynamics 365 Finance, Dynamics 365 Supply Chain Management, and Excel files in SharePoint Online.\nYou need to recommend a solution to ensure that the agent can deliver accurate and timely responses.\nWhat should you recommend?",
+   "url": "",
+   "type": "single",
+   "options": [
+    {
+     "k": "A",
+     "t": "Implement a model router for query handling."
+    },
+    {
+     "k": "B",
+     "t": "Create custom prompts."
+    },
+    {
+     "k": "C",
+     "t": "Implement Microsoft Power Platform connectors."
+    },
+    {
+     "k": "D",
+     "t": "Enable incremental indexing in Azure AI Search."
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "cat": "D1",
+   "exp": "Copilot Studio 要整合 ServiceNow、D365 Finance、SCM 與 SharePoint 的 Excel，最直接的做法是 Power Platform 連接器（ExamTopics 100% 選 C）。"
+  },
+  {
    "id": "T1Q22",
    "exam": "Topic 1 Q22",
    "q": "A manufacturing company wants to deploy an agent that will automate supplier invoice processing.\nYou are designing a solution to evaluate the financial implications of the deployment. The company is especially concerned about budget overruns.\nYou need to ensure that the solution considers the total cost of ownership (TCO), the expected savings from using automation, and whether to extend the existing AI capabilities.\nWhat should you include in the design?",
@@ -786,7 +816,7 @@ const AB100_DATA = {
     }
    ],
    "cat": "D2",
-   "exp": "訂單履行與出貨流程編排用自主代理；歷史資料與趨勢分析用任務代理。",
+   "exp": "訂單履行與出貨流程編排用自主代理；歷史資料與趨勢分析用任務代理。　⚠ ExamTopics PDF 標示答案不同：第二項為 Autonomous（本題庫為 Task）。",
    "imgs": [
     "image8.png"
    ],
@@ -951,7 +981,7 @@ const AB100_DATA = {
     }
    ],
    "cat": "D2",
-   "exp": "Foundry hub 是 AI 模型集中工作區；AI Builder 預建提示詞可免訓練產生摘要。",
+   "exp": "Foundry hub 是 AI 模型集中工作區；AI Builder 預建提示詞可免訓練產生摘要。　⚠ ExamTopics PDF 標示答案不同：Azure OpenAI Foundry／AI Builder prebuilt model（本題庫為 Foundry hub／prebuilt prompt）。",
    "imgs": [
     "image10.png"
    ],
@@ -987,7 +1017,7 @@ const AB100_DATA = {
     }
    ],
    "cat": "D2",
-   "exp": "D365 Finance：AI 摘要協助辨識逾期發票；催收協調員摘要縮短逾期發票與付款歷史審查。",
+   "exp": "D365 Finance：AI 摘要協助辨識逾期發票；催收協調員摘要縮短逾期發票與付款歷史審查。　⚠ ExamTopics PDF 標示答案不同：第一項為 The Account Reconciliation agent（本題庫為 AI Summaries with Copilot）。",
    "imgs": [
     "image11.png"
    ],
@@ -1400,7 +1430,7 @@ const AB100_DATA = {
     "A"
    ],
    "cat": "P3",
-   "exp": "官方文件指出 Analytics 頁面提供 agent 的完整資料（綜合遙測與效能洞察）；選項中無 Application Insights 時選它。",
+   "exp": "官方文件指出 Analytics 頁面提供 agent 的完整資料（綜合遙測與效能洞察）；選項中無 Application Insights 時選它。　⚠ ExamTopics PDF 標示答案不同：C（Log Analytics，社群 63%）。以官方文件／本題庫為準，請自行斟酌。",
    "verify": "official",
    "ref": "https://learn.microsoft.com/microsoft-copilot-studio/analytics-overview"
   },
@@ -1496,7 +1526,7 @@ const AB100_DATA = {
     "A"
    ],
    "cat": "S1",
-   "exp": "Power Platform CoE 支援 AI 採用並涵蓋管理、安全與治理。"
+   "exp": "Power Platform CoE 支援 AI 採用並涵蓋管理、安全與治理。　⚠ ExamTopics PDF 標示答案不同：B（但其社群投票 100% 為 A）。以官方文件／本題庫為準，請自行斟酌。"
   },
   {
    "id": "T2Q1",
@@ -2423,7 +2453,7 @@ const AB100_DATA = {
     "A"
    ],
    "cat": "D2",
-   "exp": "將商機摘要小工具加到商機表單，改變摘要呈現方式（社群有爭議）。",
+   "exp": "將商機摘要小工具加到商機表單，改變摘要呈現方式（社群有爭議）。　⚠ ExamTopics PDF 標示答案不同：B（社群 56%）。以官方文件／本題庫為準，請自行斟酌。",
    "verify": "official",
    "ref": "https://learn.microsoft.com/dynamics365/sales/copilot-configure-summary-fields"
   },
@@ -2466,6 +2496,41 @@ const AB100_DATA = {
     "image21.png"
    ],
    "imgText": "Publishing the agent to Microsoft 365 Copilot meets the usage requirements for the specialists.（選項：Yes ｜ No）\nUsing managed packages across separate environments and sending only selected non-sensitive fields to the agent meet the documented deployment and security requirements.（選項：Yes ｜ No）\nConfiguring the PCF control to write the agent recommendation directly to the approval fields when the asynchronous response is received meets the accountability requirements.（選項：Yes ｜ No）"
+  },
+  {
+   "id": "T2Q32",
+   "exam": "Topic 2 Q32",
+   "q": "You are evaluating the outputs of a Microsoft Copilot prompt. The prompt must generate responses that meet the following requirements:\n• Include accurate information.\n• Stay within the requested task scope.\n• Use a required bullet-and-heading layout.\nDuring validation, you discover the following issues:\n• The responses include accurate information but do NOT consistently use the required layout.\n• The responses include information outside the requested task scope.\nYou need to identify which validation metrics measure the issues.\nWhich two prompt quality validation metrics should you prioritize? Each correct answer presents part of the solution.",
+   "url": "",
+   "type": "multi",
+   "options": [
+    {
+     "k": "A",
+     "t": "Tone Alignment"
+    },
+    {
+     "k": "B",
+     "t": "Consistency"
+    },
+    {
+     "k": "C",
+     "t": "Accuracy"
+    },
+    {
+     "k": "D",
+     "t": "Relevance"
+    },
+    {
+     "k": "E",
+     "t": "Format Compliance"
+    }
+   ],
+   "answer": [
+    "D",
+    "E"
+   ],
+   "cat": "P2",
+   "exp": "輸出格式不一致 → Format Compliance；內容超出任務範圍 → Relevance。（ExamTopics 答案 DE）"
   },
   {
    "id": "T2Q33",
@@ -2532,7 +2597,7 @@ const AB100_DATA = {
     "E"
    ],
    "cat": "D3",
-   "exp": "Copilot Studio 與 Microsoft 365 Agents SDK 可讓 agent 在 M365 Copilot 與 Teams 被發現與使用。"
+   "exp": "Copilot Studio 與 Microsoft 365 Agents SDK 可讓 agent 在 M365 Copilot 與 Teams 被發現與使用。　⚠ ExamTopics PDF 標示答案不同：AE（但其社群投票 100% 為 DE）。以官方文件／本題庫為準，請自行斟酌。"
   },
   {
    "id": "T3Q1",
@@ -3106,7 +3171,7 @@ const AB100_DATA = {
     "E"
    ],
    "cat": "P3",
-   "exp": "以主題使用/低解決率的主題與產生答案品質找出不準確原因。"
+   "exp": "以主題使用/低解決率的主題與產生答案品質找出不準確原因。　⚠ ExamTopics PDF 標示答案不同：BE（50%，CE 41%）。以官方文件／本題庫為準，請自行斟酌。"
   },
   {
    "id": "T3Q18",
@@ -3418,7 +3483,7 @@ const AB100_DATA = {
     "C"
    ],
    "cat": "D3",
-   "exp": "調整提示詞限制由知識來源取回的內容量，可降低 token 使用。"
+   "exp": "調整提示詞限制由知識來源取回的內容量，可降低 token 使用。　⚠ ExamTopics PDF 標示答案不同：A（54%，C 46%）。以官方文件／本題庫為準，請自行斟酌。"
   },
   {
    "id": "T3Q27",
@@ -3583,7 +3648,7 @@ const AB100_DATA = {
     "A"
    ],
    "cat": "P1",
-   "exp": "以 GitHub Actions 在新版本部署前自動化評估（社群票數；Foundry 可觀測性亦有討論）。",
+   "exp": "以 GitHub Actions 在新版本部署前自動化評估（社群票數；Foundry 可觀測性亦有討論）。　⚠ ExamTopics PDF 標示答案不同：C（73%）。以官方文件／本題庫為準，請自行斟酌。",
    "verify": "official",
    "ref": "https://learn.microsoft.com/azure/ai-foundry/how-to/evaluation-github-action"
   },
@@ -3888,7 +3953,7 @@ const AB100_DATA = {
     }
    ],
    "cat": "P4",
-   "exp": "CISO 盤點 AI 資源用 Resource Graph；CIO 指派資料安全標籤用 Purview。",
+   "exp": "CISO 盤點 AI 資源用 Resource Graph；CIO 指派資料安全標籤用 Purview。　⚠ ExamTopics PDF 標示答案不同：CISO 為 Microsoft Purview（本題庫為 Azure Resource Graph Explorer）。",
    "imgs": [
     "image34.png"
    ],
@@ -4062,7 +4127,7 @@ const AB100_DATA = {
     "B"
    ],
    "cat": "P3",
-   "exp": "選項中無 Application Insights，Copilot Studio 的 Analytics 頁籤即內建完整監控。",
+   "exp": "選項中無 Application Insights，Copilot Studio 的 Analytics 頁籤即內建完整監控。　⚠ ExamTopics PDF 標示答案不同：C（Log Analytics，社群 100%）。以官方文件／本題庫為準，請自行斟酌。",
    "verify": "official",
    "ref": "https://learn.microsoft.com/microsoft-copilot-studio/analytics-overview"
   },
@@ -4094,7 +4159,77 @@ const AB100_DATA = {
     "C"
    ],
    "cat": "P1",
-   "exp": "D365 Finance Copilot 擴充以 Power Platform 解決方案封裝並搭配 Azure DevOps。"
+   "exp": "D365 Finance Copilot 擴充以 Power Platform 解決方案封裝並搭配 Azure DevOps。　⚠ ExamTopics PDF 標示答案不同：A（但其社群投票 100% 為 C）。以官方文件／本題庫為準，請自行斟酌。"
+  },
+  {
+   "id": "T3Q48",
+   "exam": "Topic 3 Q48",
+   "q": "Your company is deploying customer support agents in Microsoft Foundry for a claims business group that uses sensitive grounding data. The group has a production project that connects to a data source by using a project-scoped connection that uses Microsoft Entra pass-through authentication.\nThe solution has the following requirements:\n• For grounding data changes, the company must log data ingestion events, sensitivity label changes, and data movement across geographical regions. Audit records must preserve traceability for investigations, and only capture metadata.\n• The solution must use a DataZone deployment in a Foundry resource located in the United States for the Azure Direct Model of the production project.\n• Prompts and responses must only be processed within the United States.\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.",
+   "url": "",
+   "type": "slots",
+   "kind": "hotspot",
+   "slots": [
+    {
+     "label": "The DataZone deployment meets the requirements for prompt and response processing.",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": "Yes"
+    },
+    {
+     "label": "Storing full grounding documents in the audit log meets the requirements for logging data changes.",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": "No"
+    },
+    {
+     "label": "The authentication method for the production project limits grounding data access to specific user identities.",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": "Yes"
+    }
+   ],
+   "cat": "P4",
+   "exp": "美國 DataZone 部署可將提示與回應限制在美國境內；稽核紀錄只應保存中繼資料，不應存完整文件；Entra pass-through 以使用者身分限制存取。（ExamTopics 答案 Yes/No/Yes）",
+   "imgs": [
+    "image36.png"
+   ],
+   "imgText": "The DataZone deployment meets the requirements for prompt and response processing.（選項：Yes ｜ No）\nStoring full grounding documents in the audit log meets the requirements for logging data changes.（選項：Yes ｜ No）\nThe authentication method for the production project limits grounding data access to specific user identities.（選項：Yes ｜ No）"
+  },
+  {
+   "id": "T3Q49",
+   "exam": "Topic 3 Q49",
+   "q": "Your company has an AI solution that uses a Microsoft Copilot Studio agent.\nYou need to analyze user feedback to the agent responses.\nWhich metric should you use?",
+   "url": "",
+   "type": "single",
+   "options": [
+    {
+     "k": "A",
+     "t": "survey results"
+    },
+    {
+     "k": "B",
+     "t": "reactions"
+    },
+    {
+     "k": "C",
+     "t": "conversation outcomes"
+    },
+    {
+     "k": "D",
+     "t": "tool use"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "cat": "P3",
+   "exp": "分析使用者對 agent 回覆的回饋，應使用 Copilot Studio Analytics 的 reactions（按讚/倒讚）指標（ExamTopics 100% 選 B）。"
   }
  ]
 };
